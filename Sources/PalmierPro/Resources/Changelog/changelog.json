@@ -1,0 +1,17 @@
+{
+  "changelogURL": "https://github.com/palmier-io/palmier-pro/releases",
+  "entries": [
+    {
+      "version": "0.6.1",
+      "date": "2026-07-04",
+      "sections": [
+        {
+          "heading": "New",
+          "items": [
+            "Multiple timelines support: You can now create multiple timelines within a project and nest them inside each other."
+          ]
+        }
+      ]
+    }
+  ]
+}
